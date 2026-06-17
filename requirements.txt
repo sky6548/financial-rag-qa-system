@@ -1,0 +1,8 @@
+# RAG项目依赖 - 在AutoDL服务器的rag conda环境中安装
+openai>=1.0.0
+streamlit>=1.30.0
+python-dotenv>=1.0.0
+chromadb>=0.5.0
+sentence-transformers>=2.2.0
+# Embedding模型首次运行会自动下载, 建议提前下载:
+# huggingface-cli download BAAI/bge-small-zh-v1.5 --local-dir ./models/bge-small-zh-v1.5
