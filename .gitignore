@@ -24,3 +24,7 @@ Thumbs.db
 
 # 部署脚本（服务器专用）
 setup.sh
+
+# 环境导出文件（含服务器路径，不公开）
+pip_requirements_full.txt
+conda_env_spec.txt
